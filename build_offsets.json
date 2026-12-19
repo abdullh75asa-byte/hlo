@@ -1,0 +1,13 @@
+﻿{
+  "_aciklama": "Bu dosya Duz offset olarak modul isaretcilerini tutar. ModuleBase otomatik eklenir.",
+  "_ornek": "World/Camera/ViewPort/ReplayInterface degerleri build 3407'den alinmistir; 3788 icin guncellenmeli.",
+  "_yontem": "FiveM sunucuya gir, hileyi calistir, cheat_debug.log'a bak. ESP bos/kutu cizmiyorsa degerler yanlistir.",
+  "World": "0x25D7108",
+  "Camera": "0x20440C8",
+  "ViewPort": "0x20431C0",
+  "ReplayInterface": "0x1F9A9D8",
+  "bIsPlayerAiming": "0x2D3839C",
+  "PlayerAimingAt": "0x200FA10",
+  "HandleBullet": "0x102FF8C",
+  "BlipList": "0x20440C8"
+}
